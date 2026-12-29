@@ -12,6 +12,16 @@ Kernel source tree and `out-p84` build artifacts used by
   `5fb33787e8a144b47344b532f18b3d9e5e885bc4b868630135afdb67bf82808c`
   (4274 exported symbols, compatible with the 852 stock vendor modules).
 
+## Documentation
+
+- **[BUILDING.md](BUILDING.md)** — reproducible build from a clean clone with
+  Clang 18, `artifacts/config-p84`, the `abi_symbollist.raw` whitelist and the
+  Phase 8.4 embedded initramfs path/rewrite; includes `build-yupei.sh` and KMI
+  verification.
+- **[PROVENANCE.md](PROVENANCE.md)** — verified upstream diff against AOSP
+  `kernel/common` `0908354dac1b8a65a215da1ca0c9c78dcd83014f` and the exact list
+  of device-specific vs inherited GKI pieces.
+
 ## Repository contents
 
 - Kernel source code (top-level tree, excluding a duplicate nested
